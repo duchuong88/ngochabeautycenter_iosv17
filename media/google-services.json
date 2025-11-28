@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "413257310505",
+    "firebase_url": "https://ngoc-ha-beauty-center-default-rtdb.firebaseio.com",
+    "project_id": "ngoc-ha-beauty-center",
+    "storage_bucket": "ngoc-ha-beauty-center.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413257310505:android:8656bac6806ff1f77e9738",
+        "android_client_info": {
+          "package_name": "ngochabeauty.vn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4f3-9wAqQMkVg9SWCnQ5WqcmGm-YLzfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
